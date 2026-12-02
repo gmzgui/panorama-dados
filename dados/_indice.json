@@ -1,10 +1,456 @@
 {
- "atualizado_em": "2026-11-30T21:54:22+00:00",
+ "atualizado_em": "2026-12-02T20:56:30+00:00",
  "fonte": "CVM — Portal de Dados Abertos (DFP/ITR/FCA)",
  "ativos": {
+  "WEGE3": {
+   "status": "ok",
+   "empresa": "WEG S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "EMBJ3": {
+   "status": "ok",
+   "empresa": "EMBRAER S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "POMO4": {
+   "status": "ok",
+   "empresa": "MARCOPOLO S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "MOTV3": {
+   "status": "ok",
+   "empresa": "MOTIVA INFRAESTRUTURA DE MOBILIDADE S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "RAIL3": {
+   "status": "ok",
+   "empresa": "RUMO S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "MBRF3": {
+   "status": "sem dados na CVM"
+  },
+  "BEEF3": {
+   "status": "ok",
+   "empresa": "MINERVA S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "ABEV3": {
+   "status": "ok",
+   "empresa": "AMBEV S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "ASAI3": {
+   "status": "ok",
+   "empresa": "SENDAS DISTRIBUIDORA S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "individual",
+   "tipo": "geral",
+   "avisos": [
+    "Demonstrações individuais (a empresa não publica o consolidado no ITR): o lucro pode diferir do consolidado do release."
+   ]
+  },
+  "NATU3": {
+   "status": "ok",
+   "empresa": "NATURA COSMÉTICOS S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "AZZA3": {
+   "status": "ok",
+   "empresa": "AZZAS 2154 S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "CEAB3": {
+   "status": "ok",
+   "empresa": "C&A MODAS S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "LREN3": {
+   "status": "ok",
+   "empresa": "LOJAS RENNER S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "MGLU3": {
+   "status": "ok",
+   "empresa": "MAGAZINE LUIZA S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "VIVA3": {
+   "status": "ok",
+   "empresa": "VIVARA PARTICIPAÇÕES S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "CURY3": {
+   "status": "ok",
+   "empresa": "CURY CONSTRUTORA E INCORPORADORA S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "CYRE3": {
+   "status": "ok",
+   "empresa": "CYRELA BRAZIL REALTY S.A.EMPREEND E PART",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "DIRR3": {
+   "status": "ok",
+   "empresa": "DIRECIONAL ENGENHARIA S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "MRVE3": {
+   "status": "ok",
+   "empresa": "MRV ENGENHARIA E PARTICIPACOES S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "TEND3": {
+   "status": "ok",
+   "empresa": "CONSTRUTORA TENDA S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "SMFT3": {
+   "status": "ok",
+   "empresa": "SMARTFIT ESCOLA DE GINÁSTICA E DANÇA S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "COGN3": {
+   "status": "ok",
+   "empresa": "COGNA EDUCAÇÃO S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "RENT3": {
+   "status": "ok",
+   "empresa": "LOCALIZA RENT A CAR S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "VAMO3": {
+   "status": "ok",
+   "empresa": "VAMOS LOCAÇÃO DE CAMINHÕES, MÁQUINAS E EQUIPAMENTOS S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "YDUQ3": {
+   "status": "ok",
+   "empresa": "YDUQS PARTICIPACOES S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "ALOS3": {
+   "status": "ok",
+   "empresa": "ALLOS S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "IGTI11": {
+   "status": "ok",
+   "empresa": "IGUATEMI S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "MULT3": {
+   "status": "ok",
+   "empresa": "MULTIPLAN - EMPREEND IMOBILIARIOS S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "ITSA4": {
+   "status": "ok",
+   "empresa": "ITAÚSA S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "BBDC3": {
+   "status": "ok",
+   "empresa": "BCO BRADESCO S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "individual",
+   "tipo": "banco",
+   "avisos": [
+    "Demonstrações individuais (a empresa não publica o consolidado no ITR): o lucro pode diferir do consolidado do release."
+   ]
+  },
+  "BBDC4": {
+   "status": "ok",
+   "empresa": "BCO BRADESCO S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "individual",
+   "tipo": "banco",
+   "avisos": [
+    "Demonstrações individuais (a empresa não publica o consolidado no ITR): o lucro pode diferir do consolidado do release."
+   ]
+  },
+  "BBAS3": {
+   "status": "ok",
+   "empresa": "BCO BRASIL S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "individual",
+   "tipo": "banco",
+   "avisos": [
+    "Demonstrações individuais (a empresa não publica o consolidado no ITR): o lucro pode diferir do consolidado do release."
+   ]
+  },
+  "BPAC11": {
+   "status": "ok",
+   "empresa": "BCO BTG PACTUAL S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "individual",
+   "tipo": "banco",
+   "avisos": [
+    "Demonstrações individuais (a empresa não publica o consolidado no ITR): o lucro pode diferir do consolidado do release."
+   ]
+  },
+  "ITUB4": {
+   "status": "ok",
+   "empresa": "ITAU UNIBANCO HOLDING S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "banco",
+   "avisos": []
+  },
+  "SANB11": {
+   "status": "ok",
+   "empresa": "BCO SANTANDER (BRASIL) S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "banco",
+   "avisos": []
+  },
+  "BBSE3": {
+   "status": "ok",
+   "empresa": "BB SEGURIDADE PARTICIPAÇÕES S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "seguradora",
+   "avisos": [
+    "Somas da DRE não fecham em 2024-12-31, 2025-03-31, 2025-06-30, 2025-09-30, 2025-12-31, 2026-03-31, 2026-06-30, 2026-09-30: confira esses trimestres no release da empresa."
+   ]
+  },
+  "CXSE3": {
+   "status": "ok",
+   "empresa": "CAIXA SEGURIDADE PARTICIPAÇÕES S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "seguradora",
+   "avisos": []
+  },
+  "PSSA3": {
+   "status": "ok",
+   "empresa": "PORTO SEGURO S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "seguradora",
+   "avisos": []
+  },
+  "B3SA3": {
+   "status": "ok",
+   "empresa": "B3 S.A. - BRASIL, BOLSA, BALCÃO",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "KLBN11": {
+   "status": "ok",
+   "empresa": "KLABIN S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "SUZB3": {
+   "status": "ok",
+   "empresa": "SUZANO S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "BRAP4": {
+   "status": "ok",
+   "empresa": "BRADESPAR S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "individual",
+   "tipo": "geral",
+   "avisos": [
+    "Demonstrações individuais (a empresa não publica o consolidado no ITR): o lucro pode diferir do consolidado do release."
+   ]
+  },
+  "CMIN3": {
+   "status": "sem dados na CVM"
+  },
   "VALE3": {
    "status": "ok",
    "empresa": "VALE S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "GGBR4": {
+   "status": "ok",
+   "empresa": "GERDAU S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "GOAU4": {
+   "status": "ok",
+   "empresa": "METALURGICA GERDAU S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "CSNA3": {
+   "status": "sem dados na CVM"
+  },
+  "USIM5": {
+   "status": "ok",
+   "empresa": "USINAS SID DE MINAS GERAIS S.A.-USIMINAS",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "BRAV3": {
+   "status": "ok",
+   "empresa": "BRAVA ENERGIA S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "CSAN3": {
+   "status": "ok",
+   "empresa": "COSAN S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "PETR3": {
+   "status": "ok",
+   "empresa": "PETROLEO BRASILEIRO S.A. PETROBRAS",
    "ultimo_trimestre": "2026-09-30",
    "trimestres": 23,
    "demonstracoes": "consolidado",
@@ -20,38 +466,220 @@
    "tipo": "geral",
    "avisos": []
   },
-  "ITUB4": {
+  "PRIO3": {
    "status": "ok",
-   "empresa": "ITAU UNIBANCO HOLDING S.A.",
+   "empresa": "PRIO S.A.",
    "ultimo_trimestre": "2026-09-30",
    "trimestres": 23,
    "demonstracoes": "consolidado",
-   "tipo": "banco",
+   "tipo": "geral",
    "avisos": []
   },
-  "BPAC11": {
+  "UGPA3": {
    "status": "ok",
-   "empresa": "BCO BTG PACTUAL S.A.",
+   "empresa": "ULTRAPAR PARTICIPACOES S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "VBBR3": {
+   "status": "ok",
+   "empresa": "VIBRA ENERGIA S/A",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "HYPE3": {
+   "status": "ok",
+   "empresa": "HYPERA S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "RADL3": {
+   "status": "ok",
+   "empresa": "RAIA DROGASIL S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "FLRY3": {
+   "status": "ok",
+   "empresa": "FLEURY S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "HAPV3": {
+   "status": "ok",
+   "empresa": "HAPVIDA PARTICIPAÇÕES E INVESTIMENTOS S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "RDOR3": {
+   "status": "ok",
+   "empresa": "REDE D'OR SÃO LUIZ S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "TOTS3": {
+   "status": "ok",
+   "empresa": "TOTVS S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "VIVT3": {
+   "status": "ok",
+   "empresa": "TELEFÔNICA BRASIL S.A",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "TIMS3": {
+   "status": "ok",
+   "empresa": "TIM S.A.",
    "ultimo_trimestre": "2026-09-30",
    "trimestres": 23,
    "demonstracoes": "individual",
-   "tipo": "banco",
+   "tipo": "geral",
    "avisos": [
     "Demonstrações individuais (a empresa não publica o consolidado no ITR): o lucro pode diferir do consolidado do release."
    ]
   },
-  "PSSA3": {
+  "CSMG3": {
    "status": "ok",
-   "empresa": "PORTO SEGURO S.A.",
+   "empresa": "CIA SANEAMENTO DE MINAS GERAIS-COPASA MG",
    "ultimo_trimestre": "2026-09-30",
    "trimestres": 23,
    "demonstracoes": "consolidado",
-   "tipo": "seguradora",
+   "tipo": "geral",
    "avisos": []
   },
-  "ITSA4": {
+  "SBSP3": {
    "status": "ok",
-   "empresa": "ITAÚSA S.A.",
+   "empresa": "CIA SANEAMENTO BASICO EST SAO PAULO",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "individual",
+   "tipo": "geral",
+   "avisos": [
+    "Demonstrações individuais (a empresa não publica o consolidado no ITR): o lucro pode diferir do consolidado do release."
+   ]
+  },
+  "AURE3": {
+   "status": "ok",
+   "empresa": "AUREN ENERGIA S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "AXIA3": {
+   "status": "ok",
+   "empresa": "CENTRAIS ELET BRAS S.A. - ELETROBRAS",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "CMIG4": {
+   "status": "ok",
+   "empresa": "CIA ENERGETICA DE MINAS GERAIS - CEMIG",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "CPLE3": {
+   "status": "ok",
+   "empresa": "CIA PARANAENSE DE ENERGIA - COPEL",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "CPFE3": {
+   "status": "ok",
+   "empresa": "CPFL ENERGIA S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "ENGI11": {
+   "status": "ok",
+   "empresa": "ENERGISA S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "ENEV3": {
+   "status": "ok",
+   "empresa": "ENEVA S.A",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "EGIE3": {
+   "status": "ok",
+   "empresa": "ENGIE BRASIL ENERGIA S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "EQTL3": {
+   "status": "ok",
+   "empresa": "EQUATORIAL S.A.",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "ISAE4": {
+   "status": "ok",
+   "empresa": "ISA ENERGIA BRASIL",
+   "ultimo_trimestre": "2026-09-30",
+   "trimestres": 23,
+   "demonstracoes": "consolidado",
+   "tipo": "geral",
+   "avisos": []
+  },
+  "TAEE11": {
+   "status": "ok",
+   "empresa": "TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
    "ultimo_trimestre": "2026-09-30",
    "trimestres": 23,
    "demonstracoes": "consolidado",
@@ -80,15 +708,6 @@
     "Demonstrações individuais (a empresa não publica o consolidado no ITR): o lucro pode diferir do consolidado do release."
    ]
   },
-  "CMIG4": {
-   "status": "ok",
-   "empresa": "CIA ENERGETICA DE MINAS GERAIS - CEMIG",
-   "ultimo_trimestre": "2026-09-30",
-   "trimestres": 23,
-   "demonstracoes": "consolidado",
-   "tipo": "geral",
-   "avisos": []
-  },
   "DEXP3": {
    "status": "ok",
    "empresa": "DEXXOS PARTICIPAÇÕES S.A.",
@@ -106,28 +725,6 @@
    "demonstracoes": "consolidado",
    "tipo": "geral",
    "avisos": []
-  },
-  "BBSE3": {
-   "status": "ok",
-   "empresa": "BB SEGURIDADE PARTICIPAÇÕES S.A.",
-   "ultimo_trimestre": "2026-09-30",
-   "trimestres": 23,
-   "demonstracoes": "consolidado",
-   "tipo": "seguradora",
-   "avisos": [
-    "Somas da DRE não fecham em 2024-12-31, 2025-03-31, 2025-06-30, 2025-09-30, 2025-12-31, 2026-03-31, 2026-06-30, 2026-09-30: confira esses trimestres no release da empresa."
-   ]
-  },
-  "BBAS3": {
-   "status": "ok",
-   "empresa": "BCO BRASIL S.A.",
-   "ultimo_trimestre": "2026-09-30",
-   "trimestres": 23,
-   "demonstracoes": "individual",
-   "tipo": "banco",
-   "avisos": [
-    "Demonstrações individuais (a empresa não publica o consolidado no ITR): o lucro pode diferir do consolidado do release."
-   ]
   }
  }
 }
