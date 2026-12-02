@@ -10,6 +10,8 @@ Fontes (Portal de Dados Abertos da CVM):
   ITR  (trimestral):     /dados/CIA_ABERTA/DOC/ITR/DADOS/itr_cia_aberta_<ano>.zip
   DFP  (anual):          /dados/CIA_ABERTA/DOC/DFP/DADOS/dfp_cia_aberta_<ano>.zip
 
+Versão 2.2 (02/12/2026): grava também dados/_resumo.json (múltiplos-base de todas as empresas num arquivo só,
+usado pela ferramenta fundamentos_lote do conector 1.8); IGTI11 como unit de 3 ações; ativos.txt com o Ibovespa inteiro.
 Versão 2.1 (20/11/2026): conferência da DRE não acusa mais os bancos no modelo COSIF (3.11 = reversão de JCP).
 Versão 2 (19/11/2026): uma base (consolidado OU individual) por empresa em todos os anos; lucro dos
 controladores conferido contra o lucro do período; tipo "seguradora" (PSSA3); conferência das somas
@@ -31,7 +33,7 @@ CACHE = os.path.join(PASTA, ".cache")
 # CNPJ de emissores cujo ticker pode não aparecer no FCA (ex.: units). Pode sobrescrever no ativos.txt.
 CNPJ_PADRAO = {"BPAC11": "30306294000145"}
 
-UNITS_PADRAO = {"BPAC11": 3, "SAPR11": 5, "TAEE11": 3, "KLBN11": 5, "SANB11": 2, "ALUP11": 3, "ENGI11": 5}
+UNITS_PADRAO = {"IGTI11": 3, "BPAC11": 3, "SAPR11": 5, "TAEE11": 3, "KLBN11": 5, "SANB11": 2, "ALUP11": 3, "ENGI11": 5}
 
 # Tipo de empresa quando a DRE da CVM não deixa claro (ex.: Porto Seguro publica no modelo de empresa comum,
 # mas as aplicações da seguradora não são "caixa" e EV/dívida líquida não fazem sentido).
@@ -531,6 +533,33 @@ def ttm(trimestres):
 
 
 # ---------------------------------------------------------------- principal
+def gravar_resumo(ativos, agora):
+    """dados/_resumo.json: o essencial de cada empresa para calcular múltiplos com o preço do dia
+    (ações, units, lucro/EBIT/receita dos 12 meses, patrimônio e dívida do último balanço)."""
+    out = {"atualizado_em": agora, "fonte": "CVM — Portal de Dados Abertos (DFP/ITR)", "ativos": {}}
+    for t in ativos:
+        caminho = os.path.join(SAIDA, f"{t}.json")
+        if not os.path.exists(caminho):
+            continue
+        try:
+            with open(caminho, encoding="utf-8") as f:
+                r = json.load(f)
+        except Exception:
+            continue
+        bal = (r.get("balancos") or [{}])[-1]
+        tri = r.get("trimestres") or []
+        out["ativos"][t] = {
+            "empresa": r.get("empresa"), "tipo": r.get("tipo"), "demonstracoes": r.get("demonstracoes"),
+            "acoes_em_circulacao": (r.get("acoes") or {}).get("em_circulacao"), "acoes_por_unit": r.get("acoes_por_unit", 1),
+            "ttm": {k: (r.get("ttm") or {}).get(k) for k in ("receita", "ebit", "ebitda", "lucro_liquido", "lucro_controladores")},
+            "pl": bal.get("pl"), "pl_controladores": bal.get("pl_controladores"), "divida_liquida": bal.get("divida_liquida"),
+            "data_balanco": bal.get("data"), "ultimo_trimestre": tri[-1]["fim"] if tri else None,
+        }
+    with open(os.path.join(SAIDA, "_resumo.json"), "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+    print(f"  _resumo.json: {len(out['ativos'])} empresas")
+
+
 def main():
     anos_n = 6
     if "--anos" in sys.argv:
@@ -634,6 +663,7 @@ def main():
         indice["downloads_falharam"] = faltou
     with open(os.path.join(SAIDA, "_indice.json"), "w", encoding="utf-8") as f:
         json.dump(indice, f, ensure_ascii=False, indent=1)
+    gravar_resumo(ativos, agora)
     print("Pronto." + (f" ({erros} empresa(s) com erro)" if erros else ""))
     return 0
 
